@@ -1,0 +1,38 @@
+package selepractice;
+
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+
+public class Elements_Methods_Assignment {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		
+		String url = "https://www.hyrtutorials.com/p/basic-controls.html";
+		WebDriver driver = new ChromeDriver();
+		driver.get(url);
+		WebElement FirstName = driver.findElement(By.id("firstName"));
+		FirstName.sendKeys("Harsha");
+		
+		WebElement LastName = driver.findElement(By.id("lastName"));
+		LastName.sendKeys("Pathi");
+		
+		WebElement GenderButton = driver.findElement(By.id("femalerb"));
+		GenderButton.click();
+		
+		WebElement LanguagesKnown = driver.findElement(By.id("englishchbx"));
+		LanguagesKnown.click();
+		
+		WebElement Email = driver.findElement(By.id("email"));
+		Email.sendKeys("pharsha430@gmail.com");
+
+		WebElement Password = driver.findElement(By.name("psw"));
+		Password.sendKeys("Harsha@123");
+		
+		WebElement RegisterButton = driver.findElement(By.id("registerbtn"));
+		RegisterButton.click();
+	}
+
+}
